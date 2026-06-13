@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Team Allocator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎓 Random Team Allocation System</h1>
+
+<p style="text-align:center;">
+Allocate project teams automatically using USN-based randomization
+</p>
+
+<div class="dashboard-buttons">
+    <button onclick="showTeacher()">Faculty Dashboard</button>
+    <button onclick="showStudent()">Student Dashboard</button>
+</div>
+
+<hr>
+
+<!-- Teacher Dashboard -->
+<div id="teacherSection">
+
+    <h2>Faculty Section</h2>
+
+    <textarea
+        id="studentList"
+        placeholder="Enter USN,Name (one student per line)">
+    </textarea>
+
+	<h3>Project Topics</h3>
+
+    <textarea
+        id="topicList"
+        placeholder="Enter one project topic per line">
+    </textarea>
+
+    <br><br>
+
+    <button onclick="generateTeams()">
+        Generate Teams
+    </button>
+
+    <button onclick="downloadExcel()">
+    	Download Teams Excel
+    </button>
+
+    <br><br>
+
+    <div id="teamDisplay"></div>
+
+</div>
+
+<!-- Student Dashboard -->
+<div id="studentSection" style="display:none;">
+
+    <h2>Student Section</h2>
+
+    <input
+        type="text"
+        id="searchName"
+        placeholder="Enter your USN">
+
+    <button onclick="findTeam()">
+        Find My Team
+    </button>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="script.js"></script>
+
+<hr>
+
+<p style="text-align:center;">
+Developed by Kavyashree B L <br>Assistant Professor, Department of CSE</br><br>ATME College of Engineering</br>
+</p>
+
+</body>
+</html>
